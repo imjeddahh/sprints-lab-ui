@@ -1,0 +1,46 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "sprintslab",
+  "homepage": "https://sprintslab.xyz",
+  "items": [
+    {
+      "name": "animated-button",
+      "type": "registry:component",
+      "title": "Animated Button",
+      "description": "A button with hover lift, a soft glow and a press effect. Pure Tailwind, no JavaScript.",
+      "files": [
+        {
+          "path": "registry/sprints/animated-button/animated-button.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "categories": ["buttons"]
+    },
+    {
+      "name": "glow-card",
+      "type": "registry:component",
+      "title": "Glow Card",
+      "description": "A card with a spotlight that follows the cursor, using two CSS variables and a radial gradient.",
+      "files": [
+        {
+          "path": "registry/sprints/glow-card/glow-card.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "categories": ["cards"]
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:component",
+      "title": "Skeleton",
+      "description": "A reusable skeleton loader that shows the shape of your content before the data arrives.",
+      "files": [
+        {
+          "path": "registry/sprints/skeleton/skeleton.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "categories": ["loading"]
+    }
+  ]
+}

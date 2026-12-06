@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SPRINTS Lab UI
 
-## Getting Started
+Free, animated React + Tailwind components from [SPRINTS Lab](https://sprintslab.xyz) Shorts. Copy the code or install any component with one command.
 
-First, run the development server:
+**Live demos:** https://sprintslab.xyz/components · **YouTube:** [@sprintslab](https://www.youtube.com/@sprintslab)
+
+## Install a component
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npx shadcn@latest add https://sprintslab.xyz/r/glow-card.json
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Component | Install |
+| --- | --- |
+| [Animated Button](https://sprintslab.xyz/components/animated-button) | `npx shadcn@latest add https://sprintslab.xyz/r/animated-button.json` |
+| [Glow Card](https://sprintslab.xyz/components/glow-card) | `npx shadcn@latest add https://sprintslab.xyz/r/glow-card.json` |
+| [Skeleton](https://sprintslab.xyz/components/skeleton) | `npx shadcn@latest add https://sprintslab.xyz/r/skeleton.json` |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Run the site locally
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm install
+npm run dev
+```
 
-## Learn More
+`npm run build` runs `shadcn build` first, which writes the registry files to `public/r/`.
 
-To learn more about Next.js, take a look at the following resources:
+## Add a new component
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Add the component file under `registry/sprints/<name>/<name>.tsx`.
+2. Add a demo in `demos/<name>.tsx` and register it in `demos/index.tsx` (plus a usage snippet).
+3. Add an item to `registry.json`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The page `/components/<name>` and the install file `/r/<name>.json` are created automatically.
 
-## Deploy on Vercel
+## Project structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+app/                  Next.js pages (homepage, /components, /components/[slug])
+components/           Site UI (brand components, header, footer, code block)
+registry/sprints/     The free components people install
+demos/                Demos shown on the website
+lib/                  Site config, homepage content, registry helpers
+registry.json         List of all components (source of truth)
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+
+MIT

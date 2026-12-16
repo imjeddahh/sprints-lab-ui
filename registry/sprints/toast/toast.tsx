@@ -11,7 +11,7 @@ export function useToast() {
   };
 
   const toast = msg && (
-    <div className="fixed bottom-6 right-6 rounded-lg bg-zinc-900 px-4 py-3 text-white shadow-lg">
+    <div className="fixed top-6 left-1/2 z-50 -translate-x-1/2 rounded-lg border border-white/15 bg-zinc-800 px-4 py-3 text-white shadow-lg shadow-black/40">
       {msg}
     </div>
   );

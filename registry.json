@@ -46,7 +46,7 @@
       "name": "toast",
       "type": "registry:component",
       "title": "Toast",
-      "description": "A tiny useToast hook: call show() and a message pops up in the corner, then hides itself after 2 seconds.",
+      "description": "A tiny useToast hook: call show() and a message pops up at the top of the screen, then hides itself after 2 seconds.",
       "files": [
         {
           "path": "registry/sprints/toast/toast.tsx",

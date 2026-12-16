@@ -15,6 +15,7 @@ npx shadcn@latest add https://sprintslab.xyz/r/glow-card.json
 | [Animated Button](https://sprintslab.xyz/components/animated-button) | `npx shadcn@latest add https://sprintslab.xyz/r/animated-button.json` |
 | [Glow Card](https://sprintslab.xyz/components/glow-card) | `npx shadcn@latest add https://sprintslab.xyz/r/glow-card.json` |
 | [Skeleton](https://sprintslab.xyz/components/skeleton) | `npx shadcn@latest add https://sprintslab.xyz/r/skeleton.json` |
+| [Toast](https://sprintslab.xyz/components/toast) | `npx shadcn@latest add https://sprintslab.xyz/r/toast.json` |
 
 ## Run the site locally
 

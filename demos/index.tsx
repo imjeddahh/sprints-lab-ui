@@ -2,11 +2,13 @@ import type { ComponentType } from "react";
 import { AnimatedButtonDemo } from "./animated-button";
 import { GlowCardDemo } from "./glow-card";
 import { SkeletonDemo } from "./skeleton";
+import { ToastDemo } from "./toast";
 
 export const DEMOS: Record<string, ComponentType> = {
   "animated-button": AnimatedButtonDemo,
   "glow-card": GlowCardDemo,
   skeleton: SkeletonDemo,
+  toast: ToastDemo,
 };
 
 export const USAGE: Record<string, string> = {
@@ -28,4 +30,16 @@ export const USAGE: Record<string, string> = {
     <Skeleton className="h-4 w-64" />
   </div>
 </div>`,
+  toast: `import { useToast } from "@/components/toast";
+
+export function SaveButton() {
+  const { show, toast } = useToast();
+
+  return (
+    <>
+      <button onClick={() => show("Saved ✓")}>Save</button>
+      {toast}
+    </>
+  );
+}`,
 };

@@ -2,12 +2,14 @@ import type { ComponentType } from "react";
 import { AnimatedButtonDemo } from "./animated-button";
 import { GlowCardDemo } from "./glow-card";
 import { SkeletonDemo } from "./skeleton";
+import { StatCounterDemo } from "./stat-counter";
 import { ToastDemo } from "./toast";
 
 export const DEMOS: Record<string, ComponentType> = {
   "animated-button": AnimatedButtonDemo,
   "glow-card": GlowCardDemo,
   skeleton: SkeletonDemo,
+  "stat-counter": StatCounterDemo,
   toast: ToastDemo,
 };
 
@@ -41,5 +43,11 @@ export function SaveButton() {
       {toast}
     </>
   );
+}`,  "stat-counter": `import { useCountUp } from "@/components/stat-counter";
+
+export function Stat() {
+  const n = useCountUp(12480);
+
+  return <p>{n.toLocaleString()}</p>;
 }`,
 };

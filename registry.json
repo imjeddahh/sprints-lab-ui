@@ -54,6 +54,19 @@
         }
       ],
       "categories": ["feedback"]
+    },
+    {
+      "name": "stat-counter",
+      "type": "registry:component",
+      "title": "Stat Counter",
+      "description": "A tiny useCountUp hook: numbers count up from 0 to their value with requestAnimationFrame.",
+      "files": [
+        {
+          "path": "registry/sprints/stat-counter/stat-counter.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "categories": ["animation"]
     }
   ]
 }

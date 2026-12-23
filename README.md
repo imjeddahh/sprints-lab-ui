@@ -17,6 +17,9 @@ npx shadcn@latest add https://sprintslab.xyz/r/glow-card.json
 | [Skeleton](https://sprintslab.xyz/components/skeleton) | `npx shadcn@latest add https://sprintslab.xyz/r/skeleton.json` |
 | [Toast](https://sprintslab.xyz/components/toast) | `npx shadcn@latest add https://sprintslab.xyz/r/toast.json` |
 | [Stat Counter](https://sprintslab.xyz/components/stat-counter) | `npx shadcn@latest add https://sprintslab.xyz/r/stat-counter.json` |
+| [Command Menu](https://sprintslab.xyz/components/command-menu) | `npx shadcn@latest add https://sprintslab.xyz/r/command-menu.json` |
+| [Animated Tabs](https://sprintslab.xyz/components/animated-tabs) | `npx shadcn@latest add https://sprintslab.xyz/r/animated-tabs.json` |
+| [useDebounce](https://sprintslab.xyz/components/use-debounce) | `npx shadcn@latest add https://sprintslab.xyz/r/use-debounce.json` |
 
 ## Run the site locally
 

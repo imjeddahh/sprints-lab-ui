@@ -67,6 +67,46 @@
         }
       ],
       "categories": ["animation"]
+    },
+    {
+      "name": "command-menu",
+      "type": "registry:component",
+      "title": "Command Menu",
+      "description": "A Cmd+K / Ctrl+K command palette: search box, arrow keys, Enter to run, Esc to close. No extra libraries.",
+      "files": [
+        {
+          "path": "registry/sprints/command-menu/command-menu.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "categories": ["navigation"]
+    },
+    {
+      "name": "animated-tabs",
+      "type": "registry:component",
+      "title": "Animated Tabs",
+      "description": "Tabs with a pill that slides to the active tab, using one motion layoutId.",
+      "dependencies": ["motion"],
+      "files": [
+        {
+          "path": "registry/sprints/animated-tabs/animated-tabs.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "categories": ["navigation", "animation"]
+    },
+    {
+      "name": "use-debounce",
+      "type": "registry:hook",
+      "title": "useDebounce",
+      "description": "A tiny useDebounce hook: wait until the user stops typing, so 5 keystrokes send 1 request instead of 5.",
+      "files": [
+        {
+          "path": "registry/sprints/use-debounce/use-debounce.ts",
+          "type": "registry:hook"
+        }
+      ],
+      "categories": ["hooks"]
     }
   ]
 }
